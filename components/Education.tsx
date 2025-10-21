@@ -14,11 +14,11 @@ const Education = () => {
         {/* add des prop */}
         <Card
           title=""
-          icon={<AceternityIcon order="B.C.A" />}
+          icon={<AceternityIcon order="Graduation" />}
           line1="Bachelor of Computer Application"
           line2="INTEGRAL UNIVERSITY"
-          line3="CGPA: 9.0/10"
-          line4="2022-current | Lucknow"
+          line3="CGPA: 9.2/10"
+          line4="2022-2025 | Lucknow"
         >
           <CanvasRevealEffect
             animationSpeed={3}

@@ -36,13 +36,13 @@ const Experience = () => {
                 className="lg:w-32 md:w-20 w-16"
               />
               <div className="lg:ms-5">
-                <h1 className="text-start text-xl md:text-2xl font-bold">
+                <h1 className="text-start text-lg md:text-xl font-bold">
                   {card.title}
                 </h1>
-                <h1 className="text-start text-lg md:text-xl font-bold">
+                <h1 className="text-start text-md md:text-lg font-bold">
                   {card.name}
                 </h1>
-                <h1 className="text-start text-lg md:text-lg font-semibold">
+                <h1 className="text-start text-sm md:text-md font-semibold">
                   {card.date}
                 </h1>
                 <p className="text-white-100 mt-3 font-semibold text-justify">

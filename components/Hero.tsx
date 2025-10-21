@@ -46,6 +46,9 @@ const Hero = () => {
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
             Hi! I'm Muntazir Haider, a Full Stack Web Developer.
           </p>
+          <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg">
+            +91 8957309664 | muntazirhaiderc320@gmail.com
+          </p>
 
           <a href="#about">
             <MagicButton
