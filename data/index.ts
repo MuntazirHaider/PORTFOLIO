@@ -1,3 +1,5 @@
+import { title } from "process";
+
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
@@ -15,7 +17,7 @@ export const gridItems = [
     id: 1,
     title: "Summary",
     description:
-      "My name is Muntazir Haider, and I am a final-year BCA student with a CGPA of 9.0. I am from Lucknow and have developed strong expertise in the MERN stack and Next.js. Alongside my studies, I have solved over 400 DSA problems, completed two internships, and built several impactful projects. I am passionate about creating innovative solutions and continuously enhancing my technical skills.",
+      "I’m Muntazir Haider, a passionate Full Stack Developer from Lucknow, recently graduated with a BCA (CGPA 9.2). I specialize in the MERN stack and Next.js, with hands-on experience building real-world web applications through internships and personal projects. I have a strong interest in Data Structures and Algorithms (DSA) and continuously practice problem-solving to strengthen my technical foundation. A quick learner and team player, I enjoy taking on challenges, exploring new technologies, and developing scalable, user-focused solutions that make an impact.",
     className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
     imgClassName: "w-full h-full",
     titleClassName: "justify-end",
@@ -78,6 +80,35 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
+    title: "SyncUp - Real-Time Collaboration Platform",
+    des: "A scalable real-time communication platform built with Next.js for both frontend and backend, offering secure text, audio, and video interactions. It leverages WebSockets for instant messaging, PostgreSQL for efficient data handling, and Clerk for robust authentication. Designed with Tailwind CSS and ShadcnUI, the platform provides a modern, responsive, and intuitive interface** that enhances collaboration for teams, educational groups, and online communities, ensuring a seamless and engaging digital communication experience.",
+    img: "/syncup.png",
+    iconLists: [
+      "/next.svg",
+      "/ts.svg",
+      "/shadcnui.svg",
+      "/tail.svg",
+      "/clerk.svg",
+      "/postgresql.svg",
+      "/cloudinary.svg",
+      "/socketio.svg",
+      "/livekit.svg",
+    ],
+    link: "https://syncup-1n9v.onrender.com",
+    tech: [
+      "nextjs",
+      "typescript",
+      "shadcnui",
+      "tailwind",
+      "clerk",
+      "postgresql",
+      "cloudinary",
+      "socket.io",
+      "livekit",
+    ],
+  },
+  {
+    id: 2,
     title: "VisualVerse - Social Media Platform ",
     des: "The Visual Verse app provides a seamless and engaging social experience with its intuitive 3-step registration process, featuring secure email OTP validation and a user-friendly forgot password functionality. The homepage encourages interaction, allowing users to create posts, view others' content, manage their friend list, and actively engage through likes and comments. The app supports real-time chats, including group conversations, smooth video calling, and instant notifications to keep users up-to-date. ",
     img: "https://res.cloudinary.com/ddwxsev3x/image/upload/v1734441593/Image/jmkhvquqoiqquwcnqpzv.png",
@@ -102,7 +133,7 @@ export const projects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     title: "Tracko - Track Your Task And Sync Workflow",
     des: "Tracko is a dynamic task management platform inspired by Jira, featuring a dashboard that visualizes project status with interactive charts, bars, and tables. Users can seamlessly search tasks and projects while enjoying role-based access control for secure collaboration. Its drag-and-drop interface simplifies task updates, complemented by customizable light and dark modes for user convenience. Tracko redefines productivity with an intuitive design and interactive functionality, empowering teams to manage projects effortlessly.",
     img: "https://res.cloudinary.com/ddwxsev3x/image/upload/v1734441592/Image/yz8hnvcfbsfv4pde5yua.png",
@@ -129,7 +160,7 @@ export const projects = [
     ],
   },
   {
-    id: 3,
+    id: 4,
     title: "UrbanSquare - RealState Application To List And Search Properties",
     des: "UrbanSquare is a real estate platform designed for seamless property transactions. Users can list properties for sale or rent with detailed images, while advanced search and filter options enhance property discovery. The app ensures secure authentication using JWT and bcrypt, and supports Google login via Firebase for convenience. With its user-friendly interface and robust security, UrbanSquare streamlines real estate management for both buyers and sellers.",
     img: "https://res.cloudinary.com/ddwxsev3x/image/upload/v1734441593/Image/cyokzeyc0nnd5pene1qu.png",
@@ -243,36 +274,37 @@ export const companies = [
 export const workExperience = [
   {
     id: 1,
-    title: "Mern Stack Developer At",
-    name: "Inevitable Group, Lucknow ",
-    date: "July 2023 - September 2023",
-    desc: "Developed and maintained full-stack web applications using React, Node.js, and MongoDB. Improved application performance and user experience by resolving issues and implementing new features. Contributed to a project aimed at optimizing internal processes, streamlining employee data management. Utilized tools like Winston logger, Cypress, Mocha, Chai, and Swagger to ensure high code quality, thorough testing, and proper documentation",
+    title: "Software Developer At",
+    name: "Phacolite Prolific Private Limited, Bikaner",
+    date: "March 2025 - Present (Remote)",
+    desc: "At Phacolite Prolific Pvt. Ltd., I lead the frontend development of the Local Konnect platform, building the central admin panel from scratch and enhancing the customer-facing application for a seamless user experience. I contributed to the multi-platform launch on Google Play and App Store, achieving 800+ downloads, and engineered features to manage high-volume bookings—over 2,000 during peak events. My role focuses on scalable architecture, performance optimization, and delivering intuitive, production-ready interfaces.",
     className: "md:col-span-2",
-    thumbnail: "/exp1.svg",
+    thumbnail: "/exp4.svg",
   },
   {
     id: 2,
     title: "Software Developer Intern At",
     name: "Mtechyard, Kanpur",
-    date: "January 2024 - April 2024",
+    date: "January 2024 - April 2024 (Remote)",
     desc: "Completed a remote internship, contributing to global projects by transitioning a Laravel and PHP application into a modern MERN stack. Focused on developing a fully functional frontend with advanced UI features, ensuring a seamless user experience. Demonstrated passion and dedication by working late hours after college, collaborating closely with the team and team leader to ensure successful project completion and effective communication throughout the development process.",
     className: "md:col-span-2",
     thumbnail: "/exp2.svg",
   },
-
   {
     id: 3,
-    title: "Problem Solving",
-    desc: "Developed a strong foundation in Data Structures and Algorithms by solving over 400 problems on LeetCode and over 150 on GeeksforGeeks. Gained in-depth knowledge of various problem-solving patterns and algorithms, including dynamic programming, backtracking, graph traversal, and greedy techniques. This extensive practice has sharpened my skills in approaching real-world problems methodically and efficiently. My passion lies in leveraging these concepts to design optimized, scalable solutions for complex challenges, making a meaningful impact in software development.",
+    title: "Software Developer Intern At",
+    name: "Inevitable Group, Lucknow ",
+    date: "July 2023 - September 2023 (Onsite)",
+    desc: "Developed and maintained full-stack web applications using React, Node.js, and MongoDB. Improved application performance and user experience by resolving issues and implementing new features. Contributed to a project aimed at optimizing internal processes, streamlining employee data management. Utilized tools like Winston logger, Cypress, Mocha, Chai, and Swagger to ensure high code quality, thorough testing, and proper documentation",
     className: "md:col-span-2",
-    thumbnail: "/exp3.svg",
+    thumbnail: "/exp1.svg",
   },
   {
     id: 4,
     title: "Full-Stack Development Projects",
     desc: "Worked on multiple projects involving diverse tech stacks and advanced technologies. Implemented complex searching and filtering algorithms to enhance data retrieval efficiency. Utilized WebSocket for real-time communication and WebRTC for video streaming solutions. Developed CRUD operations with robust security measures, employing advanced and federated authentication methods. Integrated ORM solutions and platforms like Supabase to streamline database interactions and ensure scalable backend services.",
     className: "md:col-span-2",
-    thumbnail: "/exp4.svg",
+    thumbnail: "/exp3.svg",
   },
 ];
 
